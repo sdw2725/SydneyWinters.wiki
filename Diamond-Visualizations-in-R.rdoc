@@ -1,7 +1,9 @@
-#View first 6 rows
+View first 6 rows
+
 head(diamonds)
 
-#Visualize Diamond Price by Cut
+Visualize Diamond Price by Cut
+
 ggplot(data = diamonds, aes(x = carat, y = price, color = cut)) +
   geom_point() +
   facet_wrap(~cut) + 
@@ -11,7 +13,8 @@ ggplot(data = diamonds, aes(x = carat, y = price, color = cut)) +
 ![Diamond Price by Cut](https://user-images.githubusercontent.com/111386390/195741960-ef5a0a30-5132-4c9d-a460-7c7e6f72410b.png)
 
 
-#Visualize Diamond Cut & Clarity
+Visualize Diamond Cut & Clarity
+
 ggplot(data=diamonds)+
   geom_bar(mapping=aes(x=cut,fill=clarity)) +
   labs(title = "Diamond Cut & Clarity")
@@ -20,7 +23,8 @@ ggplot(data=diamonds)+
 ![Diamond Cut   Clarity](https://user-images.githubusercontent.com/111386390/195741984-6cf39403-9a6e-4f88-aeac-ccb6c11e41f0.png)
 
 
-#Visualize Diamond Color & Cut
+Visualize Diamond Color & Cut
+
 ggplot(data=diamonds)+
   geom_bar(mapping=aes(x=color,fill=cut))+
   facet_wrap(~cut)+
