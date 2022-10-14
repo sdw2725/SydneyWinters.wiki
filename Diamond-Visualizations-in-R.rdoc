@@ -10,7 +10,7 @@ Visualize Diamond Price by Cut
   labs(title = "Diamond Price by Cut")
 
 
-https://user-images.githubusercontent.com/111386390/195741960-ef5a0a30-5132-4c9d-a460-7c7e6f72410b.png)
+https://user-images.githubusercontent.com/111386390/195741960-ef5a0a30-5132-4c9d-a460-7c7e6f72410b.png
 
 
 Visualize Diamond Cut & Clarity
@@ -20,7 +20,7 @@ Visualize Diamond Cut & Clarity
   labs(title = "Diamond Cut & Clarity")
 
 
-https://user-images.githubusercontent.com/111386390/195741984-6cf39403-9a6e-4f88-aeac-ccb6c11e41f0.png)
+https://user-images.githubusercontent.com/111386390/195741984-6cf39403-9a6e-4f88-aeac-ccb6c11e41f0.png
 
 
 Visualize Diamond Color & Cut
@@ -31,4 +31,4 @@ Visualize Diamond Color & Cut
   labs(title = "Diamond Color & Cut")
 
 
-https://user-images.githubusercontent.com/111386390/195742009-02863e2a-982e-4ebe-96ce-cf21dc27ad3e.png)
+https://user-images.githubusercontent.com/111386390/195742009-02863e2a-982e-4ebe-96ce-cf21dc27ad3e.png
